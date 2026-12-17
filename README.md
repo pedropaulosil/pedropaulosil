@@ -7,7 +7,7 @@
 ## Olá! Sou o Pedro Paulo
 
 Estudante de Análise e Desenvolvimento de Sistemas na FATEC MC e desenvolvedor back-end. Conhecimentos em C, C++, Java, C#, React, SpringBoot, JPA, Maven, Python, Javascript, CSS e HTML, My SQL, Git e Github.
-Procuro uma oportunidade em que eu possa aplicar meus conhecimentos e adentrar na área de desenvolvimento.
+Procuro uma oportunidade em que eu possa aplicar meus conhecimentos.
 
 ---
 
