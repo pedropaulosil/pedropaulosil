@@ -1,56 +1,35 @@
 <div align="center">
 
-<img width="100%" alt="Pedro Paulo" src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=200&section=header&text=Pedro%20Paulo&fontSize=55&fontColor=ffffff&animation=fadeIn&fontAlignY=35&desc=Desenvolvedor%20Back-end&descAlignY=57" />
-
-<a href="https://github.com/pedropaulosil">
-  <img alt="Digitando" src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&duration=3000&pause=800&color=36BCF7&center=true&vCenter=true&width=600&lines=Ol%C3%A1!+Sou+o+Pedro+Paulo;Estudante+de+ADS+na+FATEC+MC;Desenvolvedor+Back-end;Java+%7C+Spring+Boot+%7C+Python+%7C+C%23;Desenvolvedor" />
-</a>
+<img width="100%" alt="Olá! Sou o Pedro Paulo, desenvolvedor back-end" src="banner.svg" />
 
 </div>
 
-## Sobre mim
+## <img width="20" height="20" alt="" src="https://github.com/user-attachments/assets/bf204795-8cbb-4b91-b68f-29ee88863f2e" /> Olá! Sou o Pedro Paulo
 
-<img align="right" width="180" alt="GIF" src="https://github.com/user-attachments/assets/18d9023a-45d9-4eb1-92f2-f936d0a2bef7" />
+Estudante de Análise e Desenvolvimento de Sistemas na FATEC MC e desenvolvedor back-end. Conhecimentos em C, C++, Java, C#, React, SpringBoot, JPA, Maven, Python, Javascript, CSS e HTML, My SQL, Git e Github.
+Procuro uma oportunidade em que eu possa aplicar meus conhecimentos e adentrar na área de desenvolvimento.
 
--  Estudante de **Análise e Desenvolvimento de Sistemas** na FATEC MC
--  Desenvolvedor **back-end**
--  Procuro uma oportunidade para aplicar meus conhecimentos e adentrar na área de desenvolvimento
+---
+
+<img align="right" width="150" alt="GIF" src="https://github.com/user-attachments/assets/18d9023a-45d9-4eb1-92f2-f936d0a2bef7" />
+
+### 🤖 Linguagens e Tecnologias
+
+<p>
+  <img width="30" alt="HTML" title="HTML" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/html5/html5-original.svg" />&nbsp;
+  <img width="30" alt="CSS" title="CSS" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/css3/css3-original.svg" />&nbsp;
+  <img width="30" alt="Bootstrap" title="Bootstrap" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/bootstrap/bootstrap-original.svg" />&nbsp;
+  <img width="30" alt="Git" title="Git" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/git/git-original.svg" />&nbsp;
+  <img width="30" alt="JavaScript" title="JavaScript" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/javascript/javascript-original.svg" />&nbsp;
+  <img width="30" alt="Python" title="Python" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/python/python-original.svg" />&nbsp;
+  <img width="30" alt="Java" title="Java" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/java/java-original.svg" />&nbsp;
+  <img width="30" alt="SQL" title="SQL" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/mysql/mysql-original.svg" />&nbsp;
+  <img width="30" alt="C++" title="C++" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/cplusplus/cplusplus-original.svg" />&nbsp;
+</p>
 
 <br clear="right" />
 
-##  Linguagens e Tecnologias
-
-<div align="center">
-
-**Back-end e linguagens**
-
-<img alt="C, C++, C#, Java, Spring, Maven, Python" src="https://skillicons.dev/icons?i=c,cpp,cs,java,spring,maven,py" />
-
-**Front-end**
-
-<img alt="HTML, CSS, JavaScript, React, Bootstrap" src="https://skillicons.dev/icons?i=html,css,js,react,bootstrap" />
-
-**Banco de dados e versionamento**
-
-<img alt="MySQL, Git, GitHub" src="https://skillicons.dev/icons?i=mysql,git,github" />
-
-<sub>Também: JPA</sub>
-
-</div>
-
-## Atividade no GitHub
-
-<div align="center">
-
-<img alt="Sequência de contribuições" src="https://streak-stats.demolab.com?user=pedropaulosil&theme=tokyonight&hide_border=true&locale=pt_BR" />
-
-<br/><br/>
-
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/pedropaulosil/pedropaulosil/output/snake-dark.svg" />
-  <img alt="Cobrinha comendo minhas contribuições" src="https://raw.githubusercontent.com/pedropaulosil/pedropaulosil/output/snake.svg" />
+  <img width="100%" alt="Cobrinha nas contribuições" src="https://raw.githubusercontent.com/pedropaulosil/pedropaulosil/output/snake.svg" />
 </picture>
-
-<img width="100%" alt="" src="https://capsule-render.vercel.app/api?type=waving&color=0:2c5364,50:203a43,100:0f2027&height=120&section=footer" />
-
-</div>
