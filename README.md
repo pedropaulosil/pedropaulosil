@@ -12,13 +12,13 @@
 
 <img align="right" width="180" alt="GIF" src="https://github.com/user-attachments/assets/18d9023a-45d9-4eb1-92f2-f936d0a2bef7" />
 
-- 🎓 Estudante de **Análise e Desenvolvimento de Sistemas** na FATEC MC
-- ⚙️ Desenvolvedor **back-end**
-- 🚀 Procuro uma oportunidade para aplicar meus conhecimentos e adentrar na área de desenvolvimento
+-  Estudante de **Análise e Desenvolvimento de Sistemas** na FATEC MC
+-  Desenvolvedor **back-end**
+-  Procuro uma oportunidade para aplicar meus conhecimentos e adentrar na área de desenvolvimento
 
 <br clear="right" />
 
-## 🤖 Linguagens e Tecnologias
+##  Linguagens e Tecnologias
 
 <div align="center">
 
@@ -38,7 +38,7 @@
 
 </div>
 
-## 📊 Atividade no GitHub
+## Atividade no GitHub
 
 <div align="center">
 
