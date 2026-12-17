@@ -8,7 +8,7 @@
 
 </div>
 
-## <img width="24" height="24" alt="" src="https://github.com/user-attachments/assets/bf204795-8cbb-4b91-b68f-29ee88863f2e" /> Sobre mim
+## Sobre mim
 
 <img align="right" width="180" alt="GIF" src="https://github.com/user-attachments/assets/18d9023a-45d9-4eb1-92f2-f936d0a2bef7" />
 
