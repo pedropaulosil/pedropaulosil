@@ -3,7 +3,7 @@
 <img width="100%" alt="Pedro Paulo" src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=200&section=header&text=Pedro%20Paulo&fontSize=55&fontColor=ffffff&animation=fadeIn&fontAlignY=35&desc=Desenvolvedor%20Back-end&descAlignY=57" />
 
 <a href="https://github.com/pedropaulosil">
-  <img alt="Digitando" src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&duration=3000&pause=800&color=36BCF7&center=true&vCenter=true&width=600&lines=Ol%C3%A1!+Sou+o+Pedro+Paulo;Estudante+de+ADS+na+FATEC+MC;Desenvolvedor+Back-end;Java+%7C+Spring+Boot+%7C+Python+%7C+C%23;Em+busca+de+uma+oportunidade" />
+  <img alt="Digitando" src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&duration=3000&pause=800&color=36BCF7&center=true&vCenter=true&width=600&lines=Ol%C3%A1!+Sou+o+Pedro+Paulo;Estudante+de+ADS+na+FATEC+MC;Desenvolvedor+Back-end;Java+%7C+Spring+Boot+%7C+Python+%7C+C%23;Desenvolvedor" />
 </a>
 
 </div>
